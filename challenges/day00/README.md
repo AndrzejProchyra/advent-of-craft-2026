@@ -47,4 +47,5 @@ Passez au relais suivant à chaque fois, et lisez ce qu'il fait, pas ce qu'il di
 ## Pour démarrer
 
 [Java](../../exercises/day00/java/README.md) · [C#](../../exercises/day00/csharp/README.md) · [Kotlin](../../exercises/day00/kotlin/README.md) ·
-[TypeScript](../../exercises/day00/typescript/README.md)
+[TypeScript](../../exercises/day00/typescript/README.md) · [Python](../../exercises/day00/python/README.md) · [Rust](../../exercises/day00/rust/README.md) ·
+[Scala](../../exercises/day00/scala/README.md)
