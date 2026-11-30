@@ -13,5 +13,6 @@ Each challenge is independent: start with whichever one tempts you. The full cal
 | Day | Challenge | What you’ll learn | Categories | Mode |
 |:---:|---|---|---|---|
 | **00** | **[Alberon's test](day00/README_EN.md)**<br><sub>🎯 find Alberon's control center</sub> | Follow one real message through the code, and let tests be your fastest feedback loop | `Debugging` | 🔀 AI optional<br>⏱️ 15 min |
+| **01** | **[The Gift Allocator That Kept Breaking](day01/README_EN.md)**<br><sub>🎯 refactor the allocator without changing a single gift count</sub> | Trust what the code does, not its comments: pin it with a test, then break it on purpose to see the test notice | `Testing` `Refactoring` | 🔀 AI optional<br>⏱️ 22 min |
 
 <sub>🤖 with your AI assistant · ✋ assistant off, completions included · 🔀 your call</sub>
