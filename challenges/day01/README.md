@@ -58,4 +58,4 @@ La couverture de code peut vous aider : lancez votre test avec et regardez ce qu
 
 ## Pour démarrer
 
-[Java](../../exercises/day01/java/README.md) · [C#](../../exercises/day01/csharp/README.md) · [Kotlin](../../exercises/day01/kotlin/README.md) · [TypeScript](../../exercises/day01/typescript/README.md)
+[Java](../../exercises/day01/java/README.md) · [C#](../../exercises/day01/csharp/README.md) · [Kotlin](../../exercises/day01/kotlin/README.md) · [TypeScript](../../exercises/day01/typescript/README.md) · [Python](../../exercises/day01/python/README.md) · [Rust](../../exercises/day01/rust/README.md) · [Scala](../../exercises/day01/scala/README.md)

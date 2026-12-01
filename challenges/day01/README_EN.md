@@ -59,4 +59,4 @@ Coverage can help: run your test with it and look at what your cases never reach
 
 ## Getting started
 
-[Java](../../exercises/day01/java/README.md) · [C#](../../exercises/day01/csharp/README.md) · [Kotlin](../../exercises/day01/kotlin/README.md) · [TypeScript](../../exercises/day01/typescript/README.md)
+[Java](../../exercises/day01/java/README.md) · [C#](../../exercises/day01/csharp/README.md) · [Kotlin](../../exercises/day01/kotlin/README.md) · [TypeScript](../../exercises/day01/typescript/README.md) · [Python](../../exercises/day01/python/README.md) · [Rust](../../exercises/day01/rust/README.md) · [Scala](../../exercises/day01/scala/README.md)
